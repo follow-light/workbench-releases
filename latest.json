@@ -1,0 +1,18 @@
+{
+  "version": "1.1.0",
+  "build": 2,
+  "date": "2026-12-05",
+  "notes": "- 新应用图标（Mac / Windows）\n- Windows 版补齐：托盘面板、快速取用、全局快捷键、提醒通知、截图识字，和 Mac 功能一致\n- 新用户第一次打开是干净的，不再有预置项目；空列表给出示范\n- AI 隐私：默认推荐本地 Ollama；发送前自动打码项目名和自定义敏感词；第一次发往外部服务前确认；可以查看实际发送的内容\n- 去掉钥匙串，不再弹「允许访问钥匙串」\n- 有新版本时提醒，自动选择更快的下载线路（国内 Gitee / 国外 GitHub）\n- 知识库条目像文档一样编辑：文本正文和备注可以插图片、加标题和清单；所有条目都能加附件\n- 开机自动启动；全部数据导出 / 导入（JSON）",
+  "mac": {
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-mac-arm64.dmg",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-mac-arm64.dmg",
+    "size": 16745466,
+    "sha256": "218a59af17d4e82de9ec7057341b4afa5e4c81ebfa770c69e1a1ce911c0bbca1"
+  },
+  "windows": {
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-windows-x64.zip",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-windows-x64.zip",
+    "size": 16990436,
+    "sha256": "002ff3966fd89b705f7885a35f5edef3940aa7d59ca981aba5de9c0a15b0f070"
+  }
+}
