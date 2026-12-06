@@ -1,18 +1,18 @@
 {
-  "version": "1.1.2",
-  "build": 4,
+  "version": "1.1.3",
+  "build": 5,
   "date": "2026-12-06",
-  "notes": "### 改进\n- **Mac** 安装包已签名并通过 Apple 公证，下载后双击就能打开",
+  "notes": "### 新增\n- **知识库** 集合可以一层层往下分（子集合），点父集合能看到里面所有条目\n- **知识库** 把条目拖到左边的集合上就能归档；集合也能拖进别的集合\n- **知识库** 多选整理：⌘ / Ctrl 点加选、⇧ 点连选、⌘ / Ctrl + A 全选，可以一起移到集合、加标签、置顶、删除\n### 改进\n- **知识库** 侧栏更清爽：去掉「类型」分段；集合树有层级线，名字太长自动省略；悬停集合直接新建子集合或改名\n- **知识库** 移动、删除集合和批量操作都能撤销；标签多了先显示常用的，展开后可以筛选\n- **知识库** 条目很多时侧栏和整理操作明显更快\n- **知识库** 列表里全是图片时自动用网格显示\n### 修复\n- **知识库** 先选一条再加选，拖动时只带走了第一条",
   "mac": {
-    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-mac-universal.dmg",
-    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-mac-universal.dmg",
-    "size": 31501639,
-    "sha256": "667479995ccdeab0edb24d13e7660fdf931af91f83de8212256469b4b38491e3"
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.3/workbench-1.1.3-mac-universal.dmg",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.3/workbench-1.1.3-mac-universal.dmg",
+    "size": 31544653,
+    "sha256": "4636d5b63d724f0c96bdda5f53fd4db9460eb129e8ed6444e21d39b04a6ca627"
   },
   "windows": {
-    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-windows-x64.zip",
-    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-windows-x64.zip",
-    "size": 17028163,
-    "sha256": "f5a60c52f2a52fedb3cd490e93d6dc39042abe542ea16a15688c2457480d1aa0"
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.3/workbench-1.1.3-windows-x64.zip",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.3/workbench-1.1.3-windows-x64.zip",
+    "size": 17072507,
+    "sha256": "2602476813f25eb7a7ee938f55321c9fcce5ce5aab5a5b8fcf8653e9e488e43c"
   }
 }
