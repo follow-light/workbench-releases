@@ -1,18 +1,18 @@
 {
-  "version": "1.1.0",
-  "build": 2,
-  "date": "2026-12-05",
-  "notes": "- 新应用图标（Mac / Windows）\n- Windows 版补齐：托盘面板、快速取用、全局快捷键、提醒通知、截图识字，和 Mac 功能一致\n- 新用户第一次打开是干净的，不再有预置项目；空列表给出示范\n- AI 隐私：默认推荐本地 Ollama；发送前自动打码项目名和自定义敏感词；第一次发往外部服务前确认；可以查看实际发送的内容\n- 去掉钥匙串，不再弹「允许访问钥匙串」\n- 有新版本时提醒，自动选择更快的下载线路（国内 Gitee / 国外 GitHub）\n- 知识库条目像文档一样编辑：文本正文和备注可以插图片、加标题和清单；所有条目都能加附件\n- 开机自动启动；全部数据导出 / 导入（JSON）",
+  "version": "1.1.1",
+  "build": 3,
+  "date": "2026-12-06",
+  "notes": "### 新增\n- **新版本提醒** 发现新版本弹一次窗，更新内容按新增 / 改进 / 修复分组；之后在侧栏底部、设置按钮红点、菜单栏 / 托盘面板提醒，不再打断\n- **更新后** 第一次打开显示「已更新到 X」和这次值得试的新功能\n- **关于与维护** 设置里能看到数据放在哪、占多大，一键复制诊断信息；出错会自动记日志\n### 改进\n- **网络** 跟随系统代理（Clash 等的系统代理模式）：检查更新、下载更新、问在线 AI 在直连不通的网络里也能用；检查失败时显示原因\n- **Mac** 安装包改成通用包，老款 Intel Mac 也能用\n- **下载更新** 进度显示在弹窗里，下完告诉你接下来怎么装\n- **AI 设置** 去掉内部用的「神策 LiteLLM」预设（之前选它的会归到「自定义」，地址不变）\n- **数据备份** 窗口重做：导出、导入两张卡片，可以直接把 .zip 拖进来导入\n- **界面** 弹窗和开关统一成新样式，开关开着还是关着一眼分得清\n### 修复\n- **知识库** 没点进正文时拖入图片，接在正文末尾（之前会插到最前面）\n- **问 AI** 在设置里保存模型后马上生效（之前问 AI 页面还提示「先设置」）",
   "mac": {
-    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-mac-arm64.dmg",
-    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-mac-arm64.dmg",
-    "size": 16745466,
-    "sha256": "218a59af17d4e82de9ec7057341b4afa5e4c81ebfa770c69e1a1ce911c0bbca1"
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-mac-universal.dmg",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-mac-universal.dmg",
+    "size": 31324576,
+    "sha256": "4a47785ebac7445bc1b7b28ceb73f4c9f1c1865c969a5fa59564c80d24ab8232"
   },
   "windows": {
-    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-windows-x64.zip",
-    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.0/workbench-1.1.0-windows-x64.zip",
-    "size": 16990436,
-    "sha256": "002ff3966fd89b705f7885a35f5edef3940aa7d59ca981aba5de9c0a15b0f070"
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-windows-x64.zip",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-windows-x64.zip",
+    "size": 17028034,
+    "sha256": "26a42d569d393aea709aca81a1de52264a52ea9170e5e9decab8827255e8d7c6"
   }
 }
