@@ -1,18 +1,18 @@
 {
-  "version": "1.1.1",
-  "build": 3,
+  "version": "1.1.2",
+  "build": 4,
   "date": "2026-12-06",
-  "notes": "### 新增\n- **新版本提醒** 发现新版本弹一次窗，更新内容按新增 / 改进 / 修复分组；之后在侧栏底部、设置按钮红点、菜单栏 / 托盘面板提醒，不再打断\n- **更新后** 第一次打开显示「已更新到 X」和这次值得试的新功能\n- **关于与维护** 设置里能看到数据放在哪、占多大，一键复制诊断信息；出错会自动记日志\n### 改进\n- **网络** 跟随系统代理（Clash 等的系统代理模式）：检查更新、下载更新、问在线 AI 在直连不通的网络里也能用；检查失败时显示原因\n- **Mac** 安装包改成通用包，老款 Intel Mac 也能用\n- **下载更新** 进度显示在弹窗里，下完告诉你接下来怎么装\n- **AI 设置** 去掉内部用的「神策 LiteLLM」预设（之前选它的会归到「自定义」，地址不变）\n- **数据备份** 窗口重做：导出、导入两张卡片，可以直接把 .zip 拖进来导入\n- **界面** 弹窗和开关统一成新样式，开关开着还是关着一眼分得清\n### 修复\n- **知识库** 没点进正文时拖入图片，接在正文末尾（之前会插到最前面）\n- **问 AI** 在设置里保存模型后马上生效（之前问 AI 页面还提示「先设置」）",
+  "notes": "### 改进\n- **Mac** 安装包已签名并通过 Apple 公证，下载后双击就能打开",
   "mac": {
-    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-mac-universal.dmg",
-    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-mac-universal.dmg",
-    "size": 31324576,
-    "sha256": "4a47785ebac7445bc1b7b28ceb73f4c9f1c1865c969a5fa59564c80d24ab8232"
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-mac-universal.dmg",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-mac-universal.dmg",
+    "size": 31501639,
+    "sha256": "667479995ccdeab0edb24d13e7660fdf931af91f83de8212256469b4b38491e3"
   },
   "windows": {
-    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-windows-x64.zip",
-    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.1/workbench-1.1.1-windows-x64.zip",
-    "size": 17028034,
-    "sha256": "26a42d569d393aea709aca81a1de52264a52ea9170e5e9decab8827255e8d7c6"
+    "github": "https://github.com/follow-light/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-windows-x64.zip",
+    "gitee": "https://gitee.com/lightfollower/workbench-releases/releases/download/v1.1.2/workbench-1.1.2-windows-x64.zip",
+    "size": 17028163,
+    "sha256": "f5a60c52f2a52fedb3cd490e93d6dc39042abe542ea16a15688c2457480d1aa0"
   }
 }
